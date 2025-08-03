@@ -1,0 +1,1 @@
+Can anyone share how to intall those plugins on horos?
